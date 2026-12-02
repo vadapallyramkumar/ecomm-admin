@@ -23,7 +23,7 @@ npm run preview # serve dist locally
 | --- | --- |
 | `VITE_API_BASE_URL` | Baby Pleats API origin (no trailing slash). Build-time only. |
 
-Production value: `https://babypleats-api.onrender.com`
+Production value: `https://ecomm-api.onrender.com`
 
 Do not put API secrets, Cloudinary API secrets, or other private credentials in frontend env vars — they are embedded in the client bundle.
 
@@ -44,7 +44,7 @@ The workflow builds with `BASE_PATH=/ecomm-admin/` so asset URLs and React Route
 3. **Publish directory:** `dist`
 4. **Environment** (build-time):
 
-   - `VITE_API_BASE_URL` = `https://babypleats-api.onrender.com`
+   - `VITE_API_BASE_URL` = `https://ecomm-api.onrender.com`
 
 5. **SPA rewrite** (Redirects/Rewrites):
 
@@ -52,7 +52,7 @@ The workflow builds with `BASE_PATH=/ecomm-admin/` so asset URLs and React Route
    | --- | --- | --- |
    | `/*` | `/index.html` | Rewrite |
 
-6. Ensure the API (`babypleats-api`) allows CORS from the admin Static Site origin.
+6. Ensure the API (`ecomm-api`) allows CORS from the admin Static Site origin.
 
 After deploy, open the Render URL and confirm login, nested routes, and hard refresh on deep links (e.g. `/orders`, `/products/:id`).
 
