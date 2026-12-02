@@ -23,7 +23,7 @@ npm run preview # serve dist locally
 | --- | --- |
 | `VITE_API_BASE_URL` | Baby Pleats API origin (no trailing slash). Build-time only. |
 
-Production value: `https://ecomm-api.onrender.com`
+Production value: `https://ecomm-api-pue0.onrender.com`
 
 Do not put API secrets, Cloudinary API secrets, or other private credentials in frontend env vars — they are embedded in the client bundle.
 
@@ -44,7 +44,7 @@ The workflow builds with `BASE_PATH=/ecomm-admin/` so asset URLs and React Route
 3. **Publish directory:** `dist`
 4. **Environment** (build-time):
 
-   - `VITE_API_BASE_URL` = `https://ecomm-api.onrender.com`
+   - `VITE_API_BASE_URL` = `https://ecomm-api-pue0.onrender.com`
 
 5. **SPA rewrite** (Redirects/Rewrites):
 
