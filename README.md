@@ -27,6 +27,16 @@ Production value: `https://babypleats-api.onrender.com`
 
 Do not put API secrets, Cloudinary API secrets, or other private credentials in frontend env vars — they are embedded in the client bundle.
 
+## Deploy on GitHub Pages
+
+Pushing to `main` runs `.github/workflows/deploy-github-pages.yml`.
+
+1. In the repo: **Settings → Pages → Build and deployment → Source** = **GitHub Actions**.
+2. After the workflow succeeds, open `https://vadapallyramkumar.github.io/ecomm-admin/`.
+3. Ensure the API allows CORS from that origin.
+
+The workflow builds with `BASE_PATH=/ecomm-admin/` so asset URLs and React Router match the project Pages path. Local/`npm run build` and Render keep `base: '/'` unless `BASE_PATH` is set.
+
 ## Deploy on Render (Static Site)
 
 1. Create a **Static Site** from this repository (or use the Blueprint in `render.yaml`).
