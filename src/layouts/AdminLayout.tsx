@@ -6,14 +6,14 @@ import { signOut } from '../lib/auth'
 
 const navItems = [
   { to: '/', label: 'Overview', end: true },
+  { to: '/home', label: 'Home' },
+  { to: '/categories', label: 'Categories' },
+  { to: '/products', label: 'Products' },
+  // { to: '/inventory', label: 'Inventory' },
+  { to: '/media', label: 'Media' },
   { to: '/orders', label: 'Orders' },
   { to: '/coupons', label: 'Coupons' },
   { to: '/delivery', label: 'Delivery Management' },
-  { to: '/home', label: 'Home' },
-  { to: '/products', label: 'Products' },
-  { to: '/categories', label: 'Categories' },
-  // { to: '/inventory', label: 'Inventory' },
-  { to: '/media', label: 'Media' },
   // { to: '/settings', label: 'Settings' },
 ] as const
 
